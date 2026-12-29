@@ -1,0 +1,1522 @@
+[
+  {
+    "offset": 1149648,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"一梦千一\",t.panelDynamic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1149782,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"影摄魂 - 反照\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1150043,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"龙泉鸣\",t.panelDynamic.ignoreDefenseObjectivePercentageList,a)"
+  },
+  {
+    "offset": 1150198,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"龙泉鸣\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1150353,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"套装 - 转刃之势\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,o)"
+  },
+  {
+    "offset": 1150569,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"铁甲\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1150781,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"烈焰枪\",t.panelDynamic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1150899,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"烈焰枪\",t.panelDynamic.attackSpeedList,c)"
+  },
+  {
+    "offset": 1151017,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"烈焰枪 - 游龙\",t.panelDynamic.attackPercentageList,d)"
+  },
+  {
+    "offset": 1151239,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"丹焰凝冰\",t.panelStatic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1151372,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"广陵散\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1151505,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"套装 - 流焰焚霜\",t.panelDynamic.attackPercentageList,d)"
+  },
+  {
+    "offset": 1151639,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"套装 - 流焰焚霜\",t.panelDynamic.criticalStrikePercentageList,p)"
+  },
+  {
+    "offset": 1151903,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"穿云灭\",t.panelStatic.criticalStrikePercentageList,p)"
+  },
+  {
+    "offset": 1152041,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"穿云灭\",t.panelDynamic.criticalStrikePercentageList,h)"
+  },
+  {
+    "offset": 1152182,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"穿云灭\",t.panelDynamic.skillEnhancementPercentageList,v)"
+  },
+  {
+    "offset": 1152325,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.skill,\"九宫八卦\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1152468,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"套装 - 玄羽凌霄\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1152612,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"套装 - 玄羽凌霄\",t.panelDynamic.criticalStrikeRateList,S)"
+  },
+  {
+    "offset": 1152864,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"同战 - 无梦\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1153026,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"同战 - 无梦\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,b)"
+  },
+  {
+    "offset": 1153172,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.skill,\"引灵阵\",t.panelDynamic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1153298,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"引灵阵 - 狱灵\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1153424,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"引灵阵 - 狱灵\",t.panelDynamic.attackSpeedList,c)"
+  },
+  {
+    "offset": 1153620,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"天问\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,b)"
+  },
+  {
+    "offset": 1153760,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"套装 - 星移问天\",t.panelStatic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1154059,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"瀚海流深\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,b)"
+  },
+  {
+    "offset": 1154218,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.skill,\"清泉\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1154365,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"清泉 - 天泽\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,o)"
+  },
+  {
+    "offset": 1154511,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.skill,\"苍虬浪涌\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1154654,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"套装 - 浪涌沧击\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,C)"
+  },
+  {
+    "offset": 1154901,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"麒佑\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1155055,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"套装 - 沧流之锋\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,o)"
+  },
+  {
+    "offset": 1155271,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkill,\"霓裳清韵\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1155421,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"塞上曲 - 破阵\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1155637,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"防具套装\",t.panelStatic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1155793,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"进攻套装\",t.panelStatic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1155932,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"幽影\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,t.youyingSize*3.5)"
+  },
+  {
+    "offset": 1156170,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"承灵之啸\",t.panelDynamic.attackList,i)"
+  },
+  {
+    "offset": 1156282,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"承灵之啸\",t.panelDynamic.specialProportionList,a)"
+  },
+  {
+    "offset": 1156405,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"雾岭祀月\",t.panelDynamic.specialProportionList,t.jzProEquipmentProportion)"
+  },
+  {
+    "offset": 1156613,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"双生\",t.panelDynamic.ignoreDefenseList,r)"
+  },
+  {
+    "offset": 1156719,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"双生\",t.panelDynamic.attackList,i)"
+  },
+  {
+    "offset": 1156826,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"双生\",t.panelDynamic.criticalStrikeList,o)"
+  },
+  {
+    "offset": 1157003,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"朝暮\",t.panelDynamic.ignoreDefenseList,r)"
+  },
+  {
+    "offset": 1157117,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"朝暮\",t.panelDynamic.criticalStrikeList,o)"
+  },
+  {
+    "offset": 1157276,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"积锋\",t.panelDynamic.leaderRestrainedPercentageList,c)"
+  },
+  {
+    "offset": 1157471,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"追击\",t.panelDynamic.chengYingResonanceIncreaseDamagePercentageList,d)"
+  },
+  {
+    "offset": 1157638,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.equipment,\"追击\",t.panelDynamic.chengYingChaseIncreaseDamagePercentageList,p)"
+  },
+  {
+    "offset": 1157794,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[1].name,t.panelDynamic.criticalStrikeList,50,3)"
+  },
+  {
+    "offset": 1157940,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[1].name+\"[登封]\",t.panelDynamic.leaderRestrainedPercentageList,1,3)"
+  },
+  {
+    "offset": 1158084,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[1].name,t.panelDynamic.attackList,30,5)"
+  },
+  {
+    "offset": 1158222,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[1].name+\"[凌云]\",t.panelDynamic.leaderRestrainedPercentageList,1,5)"
+  },
+  {
+    "offset": 1158366,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[2].name,t.panelDynamic.attackList,40,3)"
+  },
+  {
+    "offset": 1158504,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[2].name,t.panelDynamic.leaderRestrainedPercentageList,2,3)"
+  },
+  {
+    "offset": 1158661,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[3].name,t.panelDynamic.leaderRestrainedPercentageList,4,0)"
+  },
+  {
+    "offset": 1158798,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[4].name,t.panelDynamic.attackList,50,5)"
+  },
+  {
+    "offset": 1158936,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.heroesName,this.heroes[4].name,t.panelDynamic.leaderRestrainedPercentageList,2,5)"
+  },
+  {
+    "offset": 1159139,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.hundredFamiliesName,\"霜焰斩锋\",t.panelDynamic.leaderRestrainedPercentageList,e)"
+  },
+  {
+    "offset": 1159301,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkillName,this.specialSkill[1].name,t.panelDynamic.criticalStrikeList,60,3)"
+  },
+  {
+    "offset": 1159459,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkillName,this.specialSkill[1].name,t.panelDynamic.leaderRestrainedPercentageList,2,3)"
+  },
+  {
+    "offset": 1159628,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkillName,this.specialSkill[3].name,t.panelDynamic.leaderRestrainedPercentageList,6,0)"
+  },
+  {
+    "offset": 1159777,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkillName,this.specialSkill[3].name,t.panelDynamic.attackList,30,3)"
+  },
+  {
+    "offset": 1159917,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkillName,this.specialSkill[4].name,t.panelDynamic.leaderRestrainedList,12,0)"
+  },
+  {
+    "offset": 1160065,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkillName,this.specialSkill[4].name,t.panelDynamic.criticalStrikeList,25,3)"
+  },
+  {
+    "offset": 1160223,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkillName,this.specialSkill[5].name,t.panelDynamic.leaderRestrainedPercentageList,2,3)"
+  },
+  {
+    "offset": 1160380,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.specialSkillName,this.specialSkill[5].name,t.panelDynamic.criticalStrikeList,80,3)"
+  },
+  {
+    "offset": 1160570,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.chengYingZong,\"武学堂\",t.panelDynamic.chengYingResonanceIncreaseDamagePercentageList,12)"
+  },
+  {
+    "offset": 1160743,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.chengYingZong,\"武学堂\",t.panelDynamic.chengYingChaseIncreaseDamagePercentageList,12)"
+  },
+  {
+    "offset": 1160916,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"刃影\",t.panelDynamic.chengYingResonanceIncreaseDamagePercentageList,12)"
+  },
+  {
+    "offset": 1161080,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"枕戈\",t.panelDynamic.chengYingChaseIncreaseDamagePercentageList,12)"
+  },
+  {
+    "offset": 1161291,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"巡影无锋\",t.panelDynamic.leaderRestrainedPercentageList,e)"
+  },
+  {
+    "offset": 1161499,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"百战魂\",t.panelDynamic.specialSkillIncreaseDamagePercentageList,i)"
+  },
+  {
+    "offset": 1161715,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"流光刃\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,a)"
+  },
+  {
+    "offset": 1161936,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"溯雪凌霜\",t.panelDynamic.conditionsIncreaseDamagePercentageList1,r)"
+  },
+  {
+    "offset": 1162192,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"缉踪追影\",t.panelDynamic.conditionsIncreaseDamagePercentageList1,r)"
+  },
+  {
+    "offset": 1162402,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"思无绝\",t.panelDynamic.wuYunIncreaseDamagePercentageList,o)"
+  },
+  {
+    "offset": 1162603,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"震龙渊\",t.panelDynamic.specialProportionList,c)"
+  },
+  {
+    "offset": 1162790,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"怒浪惊涛\",t.panelDynamic.specialProportionList,c)"
+  },
+  {
+    "offset": 1162978,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"拭剑逐芒\",t.panelDynamic.specialProportionList,c)"
+  },
+  {
+    "offset": 1163166,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"炎光灼世\",t.panelDynamic.specialProportionList,c)"
+  },
+  {
+    "offset": 1163354,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.wuYun,\"偃甲飞星\",t.panelDynamic.specialProportionList,c)"
+  },
+  {
+    "offset": 1163786,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.sunday,\"金\",t.panelDynamic.criticalStrikeHarmList,a)"
+  },
+  {
+    "offset": 1163904,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.sunday,\"金\",t.panelDynamic.specialProportionList,o)"
+  },
+  {
+    "offset": 1164244,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.sunday,\"火\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,c)"
+  },
+  {
+    "offset": 1164406,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"承影锋烁\",t.panelDynamic.chengYingResonanceIncreaseDamagePercentageList,30,45)"
+  },
+  {
+    "offset": 1164587,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"承影锋烁\",t.panelDynamic.chengYingChaseIncreaseDamagePercentageList,30,45)"
+  },
+  {
+    "offset": 1164741,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"破釜\",t.panelStatic.attackPercentageList,6,8)"
+  },
+  {
+    "offset": 1164871,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"锻寒芒\",t.panelDynamic.criticalStrikeRateList,10,13)"
+  },
+  {
+    "offset": 1165024,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"击衰\",t.panelDynamic.conditionsIncreaseDamagePercentageList2,4.5,6)"
+  },
+  {
+    "offset": 1165184,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"烬原\",t.panelDynamic.leaderRestrainedPercentageList,this.appService.utils()"
+  },
+  {
+    "offset": 1165432,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"众妙\",t.panelDynamic.conditionsIncreaseDamagePercentageList2,1.5,2)"
+  },
+  {
+    "offset": 1165601,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"斩精\",t.panelDynamic.conditionsIncreaseDamagePercentageList2,4.5,6)"
+  },
+  {
+    "offset": 1165770,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"裁锋\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,5,6.5)"
+  },
+  {
+    "offset": 1165941,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"沧浪行\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,5.4,7.2)"
+  },
+  {
+    "offset": 1166106,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"破重云\",t.panelDynamic.leaderRestrainedPercentageList,4,5.4)"
+  },
+  {
+    "offset": 1166258,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"倾照银华\",t.panelDynamic.skillEnhancementPercentageList,this.appService.utils()"
+  },
+  {
+    "offset": 1166458,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"撼月芒\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,2,2.7)"
+  },
+  {
+    "offset": 1166632,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"燃枫原\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,3.5,4.8)"
+  },
+  {
+    "offset": 1166788,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"灼星贯日\",t.panelDynamic.specialProportionList,t.zxgrInternalSkillProportion,t.zxgrInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1166982,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"绝电惊沙\",t.panelDynamic.specialProportionList,t.jdjsInternalSkillProportion,t.jdjsInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1167176,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"众妙\",t.panelDynamic.specialProportionList,t.zmInternalSkillProportion,t.zmInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1167364,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"裁锋\",t.panelDynamic.specialProportionList,t.cfInternalSkillProportion,t.cfInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1167552,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"凌穹\",t.panelDynamic.specialProportionList,t.lqInternalSkillProportion,t.lqInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1167740,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"破重云\",t.panelDynamic.specialProportionList,t.pcyInternalSkillProportion,t.pcysInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1167932,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.internalSkillName,\"撼月芒\",t.panelDynamic.specialProportionList,t.hymInternalSkillProportion,t.hymInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1168161,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"士气\",t.panelDynamic.leaderRestrainedList,t.leaderRestrainedWeakness)"
+  },
+  {
+    "offset": 1168380,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"多职业\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1168550,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"悍甲登峰\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1168740,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"斗志昂扬\",t.panelDynamic.attackPercentageList,a)"
+  },
+  {
+    "offset": 1168896,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"云阔天流\",t.panelDynamic.attackPercentageList,a)"
+  },
+  {
+    "offset": 1169065,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"翩花醉雨\",t.panelDynamic.attackPercentageList,a)"
+  },
+  {
+    "offset": 1169182,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"翩花醉雨\",t.panelDynamic.ignoreDefenseList,r)"
+  },
+  {
+    "offset": 1169522,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"花萦凌波\",t.panelDynamic.attackList,o)"
+  },
+  {
+    "offset": 1169629,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"花萦凌波\",t.panelDynamic.ignoreDefenseList,r)"
+  },
+  {
+    "offset": 1169931,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"照花弄影\",t.panelDynamic.attackList,o)"
+  },
+  {
+    "offset": 1170043,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"照花弄影\",t.panelDynamic.criticalStrikeHarmList,c)"
+  },
+  {
+    "offset": 1170571,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.attackSpeedList,d)"
+  },
+  {
+    "offset": 1170683,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.ignoreDefenseList,r)"
+  },
+  {
+    "offset": 1170816,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.ignoreDefenseObjectivePercentageList,p)"
+  },
+  {
+    "offset": 1170950,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.criticalStrikeList,h)"
+  },
+  {
+    "offset": 1171076,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.criticalStrikePercentageList,v)"
+  },
+  {
+    "offset": 1171259,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"心眼无量\",t.panelDynamic.criticalStrikeHarmList,c)"
+  },
+  {
+    "offset": 1171391,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"心眼无量\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1171584,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"伞舞清岚\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1171714,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"伞舞清岚\",t.panelDynamic.attackPercentageList,a)"
+  },
+  {
+    "offset": 1171865,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"清风 - 狐佑\",t.panelDynamic.attackPercentageList,a)"
+  },
+  {
+    "offset": 1172019,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"水月 - 渡世\",t.panelDynamic.attackPercentageList,a)"
+  },
+  {
+    "offset": 1172171,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"一以贯之\",t.panelDynamic.ignoreDefenseList,r)"
+  },
+  {
+    "offset": 1172320,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"啸海\",t.panelDynamic.ignoreDefenseList,r)"
+  },
+  {
+    "offset": 1172524,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"震龙渊\",t.panelDynamic.wuYunIncreaseDamagePercentageList,S)"
+  },
+  {
+    "offset": 1172742,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"炎光灼世\",t.panelDynamic.wuYunIncreaseDamagePercentageList,S)"
+  },
+  {
+    "offset": 1172891,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"拭剑逐芒\",t.panelDynamic.ignoreDefenseObjectivePercentageList,t.sjzmWuYunWeakness*3)"
+  },
+  {
+    "offset": 1173133,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"缉踪追影\",t.panelDynamic.wuYunIncreaseDamagePercentageList,S)"
+  },
+  {
+    "offset": 1173360,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"入梦之光\",t.panelDynamic.criticalStrikeList,h)"
+  },
+  {
+    "offset": 1173569,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"逐星阵\",t.panelDynamic.ignoreDefenseList,r)"
+  },
+  {
+    "offset": 1173784,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"碧血旗\",t.panelDynamic.leaderRestrainedList,b)"
+  },
+  {
+    "offset": 1173999,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"金刚铁臂\",t.panelDynamic.leaderRestrainedList,b)"
+  },
+  {
+    "offset": 1174198,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"广陵散\",t.panelDynamic.attackList,o)"
+  },
+  {
+    "offset": 1174408,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"九宫八卦\",t.panelDynamic.skillEnhancementList,C)"
+  },
+  {
+    "offset": 1174619,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"引灵阵\",t.panelDynamic.powerGasSeaList,E)"
+  },
+  {
+    "offset": 1174863,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"清风垂露\",t.panelDynamic.attackList,o)"
+  },
+  {
+    "offset": 1174966,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"清风垂露\",t.panelDynamic.enduranceList,R)"
+  },
+  {
+    "offset": 1175175,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"清泉\",t.panelDynamic.bodyTechniqueList,F)"
+  },
+  {
+    "offset": 1175386,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"麟甲\",t.panelDynamic.leaderRestrainedList,b)"
+  },
+  {
+    "offset": 1175633,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"比翼连枝\",t.panelDynamic.attackList,o)"
+  },
+  {
+    "offset": 1175731,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"比翼连枝\",t.panelDynamic.boneList,A)"
+  },
+  {
+    "offset": 1175969,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"水周天\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,j)"
+  },
+  {
+    "offset": 1176176,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"鲸落\",t.panelDynamic.attackPercentageList,a)"
+  },
+  {
+    "offset": 1176361,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"捍海门\",t.panelDynamic.leaderRestrainedPercentageList,i)"
+  },
+  {
+    "offset": 1176568,
+    "scope": "PVE",
+    "call": "setBuff(this.appService.gainName,\"沉浪\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,j)"
+  },
+  {
+    "offset": 1176666,
+    "scope": "PVE",
+    "call": "setBuff(t,e,i,a,r)"
+  },
+  {
+    "offset": 1409208,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"入梦之光 - 悟\",t.panelDynamic.criticalStrikeList,i)"
+  },
+  {
+    "offset": 1409401,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"逐星阵 - 悟\",t.panelDynamic.ignoreDefenseList,a)"
+  },
+  {
+    "offset": 1409596,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"碧血旗 - 悟\",t.panelDynamic.schoolRestrainedList,r)"
+  },
+  {
+    "offset": 1409776,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"金刚铁臂 - 悟\",t.panelDynamic.defenseList,o)"
+  },
+  {
+    "offset": 1409950,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"广陵散 - 悟\",t.panelDynamic.attackList,c)"
+  },
+  {
+    "offset": 1410139,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"九宫八卦 - 悟\",t.panelDynamic.skillEnhancementList,d)"
+  },
+  {
+    "offset": 1410330,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"引灵阵 - 悟\",t.panelDynamic.powerGasSeaList,p)"
+  },
+  {
+    "offset": 1410553,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"清风垂露 - 悟\",t.panelDynamic.attackList,c)"
+  },
+  {
+    "offset": 1410663,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"清风垂露 - 悟\",t.panelDynamic.enduranceList,h)"
+  },
+  {
+    "offset": 1410853,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"清泉 - 悟\",t.panelDynamic.bodyTechniqueList,v)"
+  },
+  {
+    "offset": 1411065,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"麟甲 - 悟\",t.panelDynamic.criticalStrikeResistanceList,S)"
+  },
+  {
+    "offset": 1411299,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"比翼连枝 - 悟\",t.panelDynamic.attackList,c)"
+  },
+  {
+    "offset": 1411404,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.schoolSkill,\"比翼连枝 - 悟\",t.panelDynamic.boneList,b)"
+  },
+  {
+    "offset": 1411604,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"防具套装\",t.panelStatic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1411760,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"进攻套装\",t.panelStatic.attackPercentageList,e)"
+  },
+  {
+    "offset": 1411964,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"承灵之啸\",t.panelDynamic.attackList,i)"
+  },
+  {
+    "offset": 1412076,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"承灵之啸\",t.panelDynamic.specialProportionList,a)"
+  },
+  {
+    "offset": 1412267,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"一梦千一\",t.panelDynamic.attackPercentageList,i)"
+  },
+  {
+    "offset": 1412514,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"龙泉鸣\",t.panelDynamic.ignoreDefenseObjectivePercentageList,a)"
+  },
+  {
+    "offset": 1412669,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"龙泉鸣\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1412824,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"套装 - 转刃之势\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,o)"
+  },
+  {
+    "offset": 1412985,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"烈焰枪\",t.panelDynamic.attackPercentageList,i)"
+  },
+  {
+    "offset": 1413224,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"铁甲\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1413367,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"铁甲\",t.panelStatic.healthPointsPercentageList,c)"
+  },
+  {
+    "offset": 1413494,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"铁甲\",t.panelStatic.defensePercentageList,d)"
+  },
+  {
+    "offset": 1413689,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"丹焰凝冰\",t.panelStatic.attackPercentageList,i)"
+  },
+  {
+    "offset": 1413829,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"丹焰凝冰\",t.panelDynamic.ordinaryReductionDamagePercentageList,h)"
+  },
+  {
+    "offset": 1413970,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"套装 - 流焰焚霜\",t.panelDynamic.attackPercentageList,p)"
+  },
+  {
+    "offset": 1414104,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"套装 - 流焰焚霜\",t.panelDynamic.criticalStrikePercentageList,v)"
+  },
+  {
+    "offset": 1414330,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"穿云灭\",t.panelStatic.criticalStrikePercentageList,v)"
+  },
+  {
+    "offset": 1414468,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"穿云灭\",t.panelDynamic.criticalStrikePercentageList,S)"
+  },
+  {
+    "offset": 1414609,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"穿云灭\",t.panelDynamic.skillEnhancementPercentageList,b)"
+  },
+  {
+    "offset": 1414758,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"套装 - 玄羽凌霄\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1414902,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"套装 - 玄羽凌霄\",t.panelDynamic.criticalStrikeRateList,C)"
+  },
+  {
+    "offset": 1415070,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"引灵阵\",t.panelDynamic.attackPercentageList,i)"
+  },
+  {
+    "offset": 1415209,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"同战 - 无梦\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1415371,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"同战 - 无梦\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,E)"
+  },
+  {
+    "offset": 1415590,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"天问\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,E)"
+  },
+  {
+    "offset": 1415730,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"套装 - 星移问天\",t.panelStatic.attackPercentageList,i)"
+  },
+  {
+    "offset": 1415991,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"瀚海流深\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,E)"
+  },
+  {
+    "offset": 1416150,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"清泉\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1416304,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"清泉 - 天泽\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,o)"
+  },
+  {
+    "offset": 1416456,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"套装 - 浪涌沧击\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,R)"
+  },
+  {
+    "offset": 1416728,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"麒佑\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,r)"
+  },
+  {
+    "offset": 1416883,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"麒佑\",t.panelDynamic.ordinaryReductionDamagePercentageList,h)"
+  },
+  {
+    "offset": 1417038,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.equipment,\"套装 - 沧流之锋\",t.panelDynamic.ordinaryIncreaseDamagePercentageList,o)"
+  },
+  {
+    "offset": 1417214,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.specialSkill,\"霓裳清韵\",t.panelDynamic.theyEasilyInjuredPercentageList,F)"
+  },
+  {
+    "offset": 1417611,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.sunday,\"金\",t.panelDynamic.criticalStrikeHarmList,a)"
+  },
+  {
+    "offset": 1417729,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.sunday,\"金\",t.panelDynamic.specialProportionList,r)"
+  },
+  {
+    "offset": 1417932,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.sunday,\"火\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,c)"
+  },
+  {
+    "offset": 1418180,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.sunday,\"土\",t.panelDynamic.internalSkillReductionDamagePercentageList,p)"
+  },
+  {
+    "offset": 1418322,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.sunday,\"土\",t.panelStatic.healthPointsPercentageList,h)"
+  },
+  {
+    "offset": 1418443,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"灼星贯日\",t.panelDynamic.specialProportionList,t.zxgrInternalSkillProportion,t.zxgrInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1418658,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"承影锋烁\",t.panelDynamic.chengYingChaseIncreaseDamagePercentageList,30,12)"
+  },
+  {
+    "offset": 1418839,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"承影锋烁\",t.panelDynamic.chengYingResonanceIncreaseDamagePercentageList,30,12)"
+  },
+  {
+    "offset": 1418999,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"绝电惊沙\",t.panelDynamic.specialProportionList,t.jdjsInternalSkillProportion,t.jdjsInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1419191,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"破釜\",t.panelStatic.attackPercentageList,6,8)"
+  },
+  {
+    "offset": 1419329,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"贯山月\",t.panelDynamic.schoolRestrainedPercentageList,7.5*gn.coverage,10*gn.coverage)"
+  },
+  {
+    "offset": 1419506,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"惊羽\",t.panelDynamic.schoolRestrainedPercentageList,3+3*gn.coverage,4+4*gn.coverage)"
+  },
+  {
+    "offset": 1419692,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"击衰\",t.panelDynamic.conditionsIncreaseDamagePercentageList2,4.5,6)"
+  },
+  {
+    "offset": 1419844,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"锻寒芒\",t.panelDynamic.criticalStrikeRateList,10,13)"
+  },
+  {
+    "offset": 1419988,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"楚狂歌\",t.panelDynamic.schoolRestrainedPercentageList,5.4,7.2)"
+  },
+  {
+    "offset": 1420151,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"斩精\",t.panelDynamic.conditionsIncreaseDamagePercentageList2,4.5,6)"
+  },
+  {
+    "offset": 1420320,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"众妙\",t.panelDynamic.conditionsIncreaseDamagePercentageList2,1.5,2)"
+  },
+  {
+    "offset": 1420471,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"众妙\",t.panelDynamic.specialProportionList,t.zmInternalSkillProportion,t.zmInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1420668,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"焚刃\",t.panelDynamic.schoolRestrainedPercentageList,7.2*gn.coverage,9.6*gn.coverage)"
+  },
+  {
+    "offset": 1420854,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"移星障\",t.panelDynamic.conditionsIncreaseDamagePercentageList3,12*gn.coverage,15*gn.coverage)"
+  },
+  {
+    "offset": 1421030,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"凌穹\",t.panelDynamic.specialProportionList,t.lqInternalSkillProportion,t.lqInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1421238,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"沧浪行\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,5.4,7.2)"
+  },
+  {
+    "offset": 1421412,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"裁锋\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,5,6.5)"
+  },
+  {
+    "offset": 1421563,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"裁锋\",t.panelDynamic.specialProportionList,t.cfInternalSkillProportion,t.cfInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1421756,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"征袍\",t.panelDynamic.healthPointsPercentageList,6,8)"
+  },
+  {
+    "offset": 1421912,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"纳百观\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,2.25,3)"
+  },
+  {
+    "offset": 1422072,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"纳百观\",t.panelDynamic.healthPointsPercentageList,6,8)"
+  },
+  {
+    "offset": 1422218,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"倾照银华\",t.panelDynamic.skillEnhancementPercentageList,this.appService.utils()"
+  },
+  {
+    "offset": 1422418,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"撼月芒\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,2,2.7)"
+  },
+  {
+    "offset": 1422572,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"撼月芒\",t.panelDynamic.specialProportionList,t.hymInternalSkillProportion,t.hymInternalSkillAurasProportion)"
+  },
+  {
+    "offset": 1422783,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.internalSkillName,\"燃枫原\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,3.5,4.8)"
+  },
+  {
+    "offset": 1422980,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.chengYingZong,\"武学堂\",t.panelDynamic.chengYingResonanceIncreaseDamagePercentageList,12)"
+  },
+  {
+    "offset": 1423153,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.chengYingZong,\"武学堂\",t.panelDynamic.chengYingChaseIncreaseDamagePercentageList,12)"
+  },
+  {
+    "offset": 1423326,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"刃影\",t.panelDynamic.chengYingResonanceIncreaseDamagePercentageList,12)"
+  },
+  {
+    "offset": 1423490,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"枕戈\",t.panelDynamic.chengYingChaseIncreaseDamagePercentageList,12)"
+  },
+  {
+    "offset": 1423633,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"武耀\",t.panelStatic.healthPointsPercentageList,12)"
+  },
+  {
+    "offset": 1423759,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"风华\",t.panelStatic.healthPointsPercentageList,12)"
+  },
+  {
+    "offset": 1423885,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"劫烬\",t.panelStatic.healthPointsPercentageList,7)"
+  },
+  {
+    "offset": 1424010,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"破霄\",t.panelStatic.healthPointsPercentageList,7)"
+  },
+  {
+    "offset": 1425610,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"百战魂\",t.panelDynamic.specialSkillIncreaseDamagePercentageList,p)"
+  },
+  {
+    "offset": 1425761,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"巡影无锋\",t.panelDynamic.ignoreReductionDamagePercentageList,h)"
+  },
+  {
+    "offset": 1425912,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"溯雪凌霜\",t.panelDynamic.conditionsIncreaseDamagePercentageList1,v)"
+  },
+  {
+    "offset": 1426067,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"流光刃\",t.panelDynamic.schoolSkillIncreaseDamagePercentageList,S)"
+  },
+  {
+    "offset": 1426221,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"缉踪追影\",t.panelDynamic.conditionsIncreaseDamagePercentageList1,b)"
+  },
+  {
+    "offset": 1426370,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"思无绝\",t.panelDynamic.wuYunIncreaseDamagePercentageList,C)"
+  },
+  {
+    "offset": 1426500,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"震龙渊\",t.panelDynamic.specialProportionList,E)"
+  },
+  {
+    "offset": 1426618,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"怒浪惊涛\",t.panelDynamic.specialProportionList,R)"
+  },
+  {
+    "offset": 1426737,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"拭剑逐芒\",t.panelDynamic.specialProportionList,F)"
+  },
+  {
+    "offset": 1426856,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"炎光灼世\",t.panelDynamic.specialProportionList,A)"
+  },
+  {
+    "offset": 1426975,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"偃甲飞星\",t.panelDynamic.specialProportionList,j)"
+  },
+  {
+    "offset": 1427107,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"震龙渊\",t.panelDynamic.wuYunReductionDamagePercentageList,e)"
+  },
+  {
+    "offset": 1427251,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"流光刃\",t.panelDynamic.schoolSkillReductionPercentageList,i)"
+  },
+  {
+    "offset": 1427401,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"溯雪凌霜\",t.panelDynamic.conditionsReductionDamagePercentageList1,a)"
+  },
+  {
+    "offset": 1427554,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"拭剑逐芒\",t.panelDynamic.ignoreDefenseObjectivePercentageList,r)"
+  },
+  {
+    "offset": 1427678,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"拭剑逐芒\",t.panelDynamic.defenseList,r*60)"
+  },
+  {
+    "offset": 1427795,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"炎光灼世\",t.panelDynamic.healthPointsPercentageList,o)"
+  },
+  {
+    "offset": 1427938,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"缉踪追影\",t.panelDynamic.conditionsReductionDamagePercentageList1,c)"
+  },
+  {
+    "offset": 1428081,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.wuYun,\"思无绝\",t.panelDynamic.healthPointsPercentageList,d)"
+  },
+  {
+    "offset": 1428334,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"同心一力\",t.panelDynamic.criticalStrikeList,i)"
+  },
+  {
+    "offset": 1428443,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"同心一力\",t.panelDynamic.defenseList,a)"
+  },
+  {
+    "offset": 1428554,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"同心一力\",t.panelDynamic.schoolRestrainedList,r)"
+  },
+  {
+    "offset": 1428670,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"同心一力\",t.panelDynamic.healthPointsList,o)"
+  },
+  {
+    "offset": 1428783,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"同心一力\",t.panelDynamic.ignoreDefenseList,c)"
+  },
+  {
+    "offset": 1428908,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"同心一力\",t.panelDynamic.criticalStrikeResistanceList,d)"
+  },
+  {
+    "offset": 1429032,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"同心一力\",t.panelDynamic.schoolResistList,p)"
+  },
+  {
+    "offset": 1429272,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"入梦之光\",t.panelDynamic.criticalStrikeList,i)"
+  },
+  {
+    "offset": 1429474,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"逐星阵\",t.panelDynamic.ignoreDefenseList,c)"
+  },
+  {
+    "offset": 1429678,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"碧血旗\",t.panelDynamic.schoolRestrainedList,r)"
+  },
+  {
+    "offset": 1429868,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"金刚铁臂\",t.panelDynamic.defenseList,a)"
+  },
+  {
+    "offset": 1430055,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"广陵散\",t.panelDynamic.attackList,v)"
+  },
+  {
+    "offset": 1430258,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"九宫八卦\",t.panelDynamic.skillEnhancementList,S)"
+  },
+  {
+    "offset": 1430462,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"引灵阵\",t.panelDynamic.powerGasSeaList,b)"
+  },
+  {
+    "offset": 1430699,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"清风垂露\",t.panelDynamic.attackList,v)"
+  },
+  {
+    "offset": 1430802,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"清风垂露\",t.panelDynamic.enduranceList,C)"
+  },
+  {
+    "offset": 1431004,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"清泉\",t.panelDynamic.bodyTechniqueList,E)"
+  },
+  {
+    "offset": 1431224,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"麟甲\",t.panelDynamic.criticalStrikeResistanceList,d)"
+  },
+  {
+    "offset": 1431472,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"比翼连枝\",t.panelDynamic.attackList,v)"
+  },
+  {
+    "offset": 1431570,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"比翼连枝\",t.panelDynamic.boneList,R)"
+  },
+  {
+    "offset": 1431718,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"云阔天流\",t.panelDynamic.attackPercentageList,F)"
+  },
+  {
+    "offset": 1431883,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"翩花醉雨\",t.panelDynamic.attackPercentageList,F)"
+  },
+  {
+    "offset": 1432000,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"翩花醉雨\",t.panelDynamic.ignoreDefenseList,c)"
+  },
+  {
+    "offset": 1432450,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"花萦凌波\",t.panelDynamic.attackList,v)"
+  },
+  {
+    "offset": 1432557,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"花萦凌波\",t.panelDynamic.ignoreDefenseList,c)"
+  },
+  {
+    "offset": 1432684,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"花萦凌波\",t.panelDynamic.schoolRestrainedPercentageList,A)"
+  },
+  {
+    "offset": 1432820,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"花萦凌波\",t.panelDynamic.schoolResistPercentageList,j)"
+  },
+  {
+    "offset": 1433241,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"照花弄影\",t.panelDynamic.attackList,v)"
+  },
+  {
+    "offset": 1433353,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"照花弄影\",t.panelDynamic.criticalStrikeHarmList,q)"
+  },
+  {
+    "offset": 1433485,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"照花弄影\",t.panelDynamic.schoolRestrainedPercentageList,A)"
+  },
+  {
+    "offset": 1433621,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"照花弄影\",t.panelDynamic.schoolResistPercentageList,j)"
+  },
+  {
+    "offset": 1434103,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.ignoreDefenseList,c)"
+  },
+  {
+    "offset": 1434236,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.ignoreDefenseObjectivePercentageList,W)"
+  },
+  {
+    "offset": 1434370,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.criticalStrikeList,i)"
+  },
+  {
+    "offset": 1434496,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"净世莲华\",t.panelDynamic.criticalStrikePercentageList,fe)"
+  },
+  {
+    "offset": 1434672,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"心眼无量\",t.panelDynamic.criticalStrikeHarmList,q)"
+  },
+  {
+    "offset": 1434839,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"伞舞清岚\",t.panelDynamic.attackPercentageList,F)"
+  },
+  {
+    "offset": 1434990,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"清风 - 狐佑\",t.panelDynamic.attackPercentageList,F)"
+  },
+  {
+    "offset": 1435144,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"水月 - 渡世\",t.panelDynamic.attackPercentageList,F)"
+  },
+  {
+    "offset": 1435359,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"震龙渊\",t.panelDynamic.wuYunIncreaseDamagePercentageList,Le)"
+  },
+  {
+    "offset": 1435581,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"炎光灼世\",t.panelDynamic.wuYunIncreaseDamagePercentageList,Le)"
+  },
+  {
+    "offset": 1435731,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"拭剑逐芒\",t.panelDynamic.ignoreDefenseObjectivePercentageList,t.sjzmWuYunWeakness*3)"
+  },
+  {
+    "offset": 1435976,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"缉踪追影\",t.panelDynamic.wuYunIncreaseDamagePercentageList,Le)"
+  },
+  {
+    "offset": 1436244,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"水周天\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,it)"
+  },
+  {
+    "offset": 1436452,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"鲸落\",t.panelDynamic.attackPercentageList,F)"
+  },
+  {
+    "offset": 1436651,
+    "scope": "PVP",
+    "call": "setBuff(this.appService.gainName,\"沉浪\",t.panelDynamic.internalSkillIncreaseDamagePercentageList,it)"
+  },
+  {
+    "offset": 1438325,
+    "scope": "PVP",
+    "call": "setBuff(t,e,i,a,r)"
+  }
+]
